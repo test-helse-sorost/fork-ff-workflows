@@ -11,3 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: echo "required workflow ran"
+
+  use-private-action:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: test-helse-sorost/fork-ff-action@main
