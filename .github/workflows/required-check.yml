@@ -1,0 +1,13 @@
+name: Required check (fork-ff test)
+
+on:
+  pull_request:
+  merge_group:
+
+permissions: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "required workflow ran"
